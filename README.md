@@ -6,10 +6,10 @@ e atendimento médico antes do uso com pacientes reais.
 
 **Equipe**
 
-| Integrante | Matrícula | Papel |
-|---|---|---|
-| Luis Eduardo | 2313080013 | Líder de testes e automação de API |
-| Diogo Fernando | 2313080079 | Analista de testes e automação de interface |
+| Integrante | Matrícula | GitHub | Papel |
+|---|---|---|---|
+| Luis Eduardo | 2313080013 | [@luistestlab](https://github.com/luistestlab) | Líder de testes e automação de API |
+| Diogo Fernando | 2313080079 | [@diogofmouraa](https://github.com/diogofmouraa) | Analista de testes e automação de interface |
 
 Professor: Bruno Rafael Araújo Vasconcelos
 

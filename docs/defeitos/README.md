@@ -1,6 +1,6 @@
 # Relatórios de defeito
 
-Defeitos encontrados na rodada oficial de 07/12/2026 (modelo 7.2). Todos estão abertos, porque o código do MedAgenda não foi alterado.
+Defeitos encontrados na rodada oficial de 07/12/2026 (modelo 7.2). Cada um também é uma issue do repositório: a issue #N é o DEF-N. Todos estão abertos, porque o código do MedAgenda não foi alterado.
 
 | ID | Título | Requisito | Severidade | Prioridade | Caso |
 |---|---|---|---|---|---|

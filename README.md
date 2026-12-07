@@ -77,4 +77,4 @@ k6 run carga/agenda.js    # ou: node carga/carga-node.js
 - Cada teste automatizado prepara os próprios dados e não depende da ordem de execução.
 - As datas são calculadas nos testes (ex.: "próximo dia de atendimento"), nunca fixas.
 - Só usamos dados fictícios.
-- Cada defeito tem um relatório em `docs/defeitos/` no modelo 7.2, com severidade e prioridade.
+- Cada defeito tem um relatório em `docs/defeitos/` no modelo 7.2 e uma issue no repositório (#1 a #33, a issue #N é o DEF-N), com severidade e prioridade.

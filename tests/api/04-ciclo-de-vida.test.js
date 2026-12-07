@@ -1,4 +1,4 @@
-// Ciclo de vida da consulta (RN11) — transição de estados; cancelamento (RN12); prontuário (RN13)
+// Ciclo de vida da consulta (RN11): transição de estados; cancelamento (RN12); prontuário (RN13)
 const { como, criarPaciente, criarPacienteComConta, medicos, horarioLivre, horarioLivreEntre, agendar, HORA, MIN } = require("../support/api");
 
 async function consultaDeHoje() {

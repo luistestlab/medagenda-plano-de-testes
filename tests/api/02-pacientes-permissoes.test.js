@@ -43,7 +43,7 @@ describe("Fichas de pacientes (RN05)", () => {
     });
 });
 
-describe("Matriz de permissões (3.1) — tabela de decisão perfil × ação", () => {
+describe("Matriz de permissões (3.1): tabela de decisão perfil × ação", () => {
   let consulta;
   beforeAll(async () => {
     const { helena } = await medicos();

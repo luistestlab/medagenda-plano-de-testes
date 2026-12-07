@@ -1,4 +1,4 @@
-// RNF03: horários livres e agenda do dia com 50 usuários simultâneos — p95 < 800 ms e menos de 1% de erros
+// RNF03: horários livres e agenda do dia com 50 usuários simultâneos, p95 < 800 ms e menos de 1% de erros
 import http from "k6/http";
 import { check, sleep } from "k6";
 

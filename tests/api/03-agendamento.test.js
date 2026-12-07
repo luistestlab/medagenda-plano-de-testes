@@ -117,7 +117,7 @@ describe("Limite de consultas futuras (RN09)", () => {
   });
 });
 
-describe("Valor e retorno (RN10) — tabela de decisão", () => {
+describe("Valor e retorno (RN10): tabela de decisão", () => {
   test("CT-048 [RN10] retorno até 30 dias após consulta realizada com o mesmo médico é gratuito", async () => {
     const { helena } = await medicos();
     const realizadas = (await (await como("admin")).get(`/api/consultas?status=REALIZADA&medicoId=${helena._id}&ordem=desc`)).body;

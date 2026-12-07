@@ -47,31 +47,31 @@ jobs:
           npx playwright install --with-deps chromium firefox
 
       # Suíte de regressão: precisa passar
-      - name: API: casos estáveis
+      - name: API (casos estáveis)
         working-directory: tests
         run: npm run test:api:estavel
 
-      - name: BDD: cenários estáveis
+      - name: BDD (cenários estáveis)
         working-directory: tests
         run: npm run test:bdd:estavel
 
-      - name: E2E: 5 fluxos com Page Objects
+      - name: E2E (5 fluxos com Page Objects)
         working-directory: tests
         run: npm run test:e2e
 
-      - name: Compatibilidade: Chrome 390 px, Firefox 1280 e 390 px
+      - name: Compatibilidade (Chrome 390 px, Firefox 1280 e 390 px)
         working-directory: tests
         run: npm run test:compat
 
       # Casos que verificam defeitos já relatados (DEF-xx): falham até a correção, sem bloquear o pipeline
-      - name: API: casos de defeitos conhecidos
+      - name: API (casos de defeitos conhecidos)
         working-directory: tests
         continue-on-error: true
         run: npm run test:api:defeitos
         env:
           JEST_JUNIT_OUTPUT_NAME: api-defeitos-junit.xml
 
-      - name: BDD: cenários de defeitos conhecidos
+      - name: BDD (cenários de defeitos conhecidos)
         working-directory: tests
         continue-on-error: true
         run: npm run test:bdd:defeitos
@@ -81,7 +81,7 @@ jobs:
         continue-on-error: true
         run: npm run test:a11y
 
-      - name: Desempenho: k6 (RNF03)
+      - name: Desempenho com k6 (RNF03)
         uses: grafana/setup-k6-action@v1
       - name: Executar k6
         working-directory: tests

@@ -1,0 +1,61 @@
+[
+ {
+  "passo": "consultas inicio=2026-11-30&fim=2026-11-01",
+  "status": 400,
+  "erro": "A data final deve ser igual ou posterior à inicial"
+ },
+ {
+  "passo": "consultas inicio=2026-11-15&fim=2026-11-15",
+  "status": 200,
+  "total": 0
+ },
+ {
+  "passo": "consultas inicio=2026-13-01&fim=2026-13-31",
+  "status": 200,
+  "total": 0
+ },
+ {
+  "passo": "financeiro nov/2026 tela",
+  "receita": 17200,
+  "atendimentos": 70,
+  "ticket": 245.71428571428572,
+  "realizadasNoRelatorioConsultas": 57,
+  "faltas": 11,
+  "canceladas": 13,
+  "somaRealizadas": 13900
+ },
+ {
+  "passo": "financeiro nov/2026 PDF",
+  "trecho": "Período: 01/11/2026 a 30/11/2026 Receita total: R$ 17.200,00 Atendimentos: 70 Ticket médio: R$ 245,71 "
+ },
+ {
+  "passo": "consultas nov/2026",
+  "taxaFaltasTela": 0.13580246913580246,
+  "taxaCorreta": 0.16176470588235295,
+  "primeiraConsultaHoraBrasilia": "02/11/2026, 09:30:00",
+  "linhaNoPdf": "Consultas do período Data/hora Paciente Médico Tipo Situação 02/11 12:30 Fernanda Rocha Alves Dra. Helena Costa Primeira"
+ },
+ {
+  "passo": "médico pede financeiro",
+  "status": 403
+ },
+ {
+  "passo": "atestado de consulta sem atestado",
+  "status": 404
+ },
+ {
+  "passo": "atestado PDF",
+  "diasNoProntuario": 3,
+  "crmMedico": "CRM/PB 30789",
+  "temCrm": true,
+  "trecho": "Atesto, para os devidos fins, que Miguel Duarte Neves esteve sob meus cuidados nesta data e necessita de 3 dia(s) de afastamento de suas atividades a partir de "
+ },
+ {
+  "passo": "comprovante de consulta cancelada",
+  "status": 200
+ },
+ {
+  "passo": "secretária relatório consultas PDF",
+  "status": 200
+ }
+]

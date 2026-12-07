@@ -1,0 +1,16 @@
+{
+ "consultaMongo": "consultas CANCELADA com lembreteEnviado=true + notificacao LEMBRETE",
+ "resultado": [
+  {
+   "consulta": "6b16ab07a9734275f3b01757",
+   "status": "CANCELADA",
+   "inicio": "2026-12-07T18:00:00.000Z",
+   "canceladaEm": "2026-12-07T12:51:33.873Z",
+   "lembrete": {
+    "titulo": "Lembrete de consulta",
+    "mensagem": "Você tem consulta com Dra. Helena Costa em 07/12/2026, 15:00.",
+    "criadoEm": "2026-12-07T12:51:33.873Z"
+   }
+  }
+ ]
+}

@@ -18,7 +18,7 @@ test("CT-087a [RNF04] tela de login sem violações WCAG 2.1 AA", async ({ page 
   expect(await auditar(page, "login", testInfo)).toEqual([]);
 });
 
-test("CT-087b [RNF04] tela Agendar consulta sem violações WCAG 2.1 AA", async ({ page }, testInfo) => {
+test("CT-087b [RNF04] tela Agendar consulta sem violações WCAG 2.1 AA (DEF-29)", async ({ page }, testInfo) => {
   await new PaginaLogin(page).entrar(...CONTAS.carlos);
   await page.goto("/consultas/nova");
   await expect(page.getByRole("heading", { name: "Agendar consulta" })).toBeVisible();

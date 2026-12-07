@@ -25,6 +25,27 @@ describe("Relatório de consultas (RN16)", () => {
   });
 });
 
+describe("Achados das sessões exploratórias (SE-01 e SE-02)", () => {
+  test("CT-098 [RN16] relatório de um único dia (início = fim) traz as consultas desse dia (DEF-23)", async () => {
+    const admin = await como("admin");
+    const c = (await admin.get("/api/consultas?status=REALIZADA&ordem=desc")).body[0];
+    const dia = new Date(c.inicio);
+    const r = await admin.get(`/api/relatorios/consultas?${periodo(dia, dia)}`);
+    expect(r.body.total).toBeGreaterThan(0);
+  });
+
+  test("CT-099 [RNF01] período com data inexistente (mês 13) é recusado com 400 (DEF-33)", async () => {
+    const r = await (await como("admin")).get("/api/relatorios/consultas?inicio=2026-13-01&fim=2026-13-31");
+    expect(r.status).toBe(400);
+  });
+
+  test("CT-100 [RF13, RN18] \"quero cancelar minha consulta\" recebe a orientação de cancelamento (DEF-32)", async () => {
+    const t = (await (await como("ana")).post("/api/chat", { mensagem: "quero cancelar minha consulta" })).body.texto;
+    expect(t).toMatch(/cancelar|24 horas/i);
+    expect(t).not.toMatch(/^Sua próxima consulta/);
+  });
+});
+
 describe("Relatório financeiro (RN17)", () => {
   test("CT-076 [RN17] receita = soma das consultas realizadas; atendimentos = quantidade de realizadas (DEF-25)", async () => {
     const admin = await como("admin");

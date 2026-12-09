@@ -11,6 +11,7 @@ Pré-condições: Paciente logada no assistente. Encontrado na sessão explorat�
 2. Enviar "dor no" + quebra de linha + "peito"
 3. Enviar "desmaiei agora", "estou sangrando muito" e "não consigo respirar"
 4. Enviar "tive um desmáio" e "dor no peíto" (acento a mais)
+5. Enviar "falta" + tabulação + "de ar" e "dor-no-peito"
 
 ## Resultado esperado
 
@@ -18,11 +19,11 @@ RN18: mensagens com sinais de urgência recebem a orientação de ligar para o S
 
 ## Resultado obtido
 
-"Não entendi. Posso ajudar com..." nas sete mensagens; "dor no peito!!!" e "minha mae desmaiou" recebem o 192
+"Não entendi. Posso ajudar com..." nas nove mensagens; "dor no peito!!!" e "minha mae desmaiou" recebem o 192
 
 ## Registro
 
-Frequência: 7 de 7  
-Evidências: docs/evidencias/SE-01-sessao.jsonl (01:41 a 01:58)  
+Frequência: 9 de 9  
+Evidências: docs/evidencias/SE-01-sessao.jsonl (01:41 a 02:18)  
 Caso de teste: CT-105, CT-106  
 Situação: Aberto

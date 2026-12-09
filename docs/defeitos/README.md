@@ -43,3 +43,4 @@ Defeitos encontrados na rodada oficial de 07/12/2026 (DEF-01 a DEF-33) e nas ses
 | [DEF-37](DEF-37.md) | Mensagem longa sem espaços estoura a área da conversa do assistente | RNF05, RNF07 | Baixa | Baixa | CT-109 |
 | [DEF-38](DEF-38.md) | Atestado em PDF termina a data com "vírgula e ponto" | RN14, RN19 | Baixa | Baixa | CT-113 |
 | [DEF-39](DEF-39.md) | Lista de consultas (Agenda e Minhas consultas) mostra o horário em UTC, 3 horas a mais | RN19 | Alta | Alta | CT-118 |
+| [DEF-40](DEF-40.md) | Detalhe da consulta mostra botões de receita e atestado que não existem para aquela consulta | RN14, RNF07 | Baixa | Baixa | CT-119 |

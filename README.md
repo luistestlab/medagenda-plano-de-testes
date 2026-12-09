@@ -18,11 +18,11 @@ Professor: Bruno Rafael Araújo Vasconcelos
 | Entrega | Data | Conteúdo | Situação |
 |---|---|---|---|
 | Entrega 1 | 14/11 | Plano de testes, diagramas, repositório e cronograma | Entregue |
-| Entrega 2 (final) | 14/12 | Plano revisado, 117 casos de teste, 2 sessões exploratórias, matriz de rastreabilidade e testes de carga e stress com o JMeter | Concluída |
+| Entrega 2 (final) | 14/12 | Plano revisado, 119 casos de teste, 2 sessões exploratórias, matriz de rastreabilidade e testes de carga e stress com o JMeter | Concluída |
 
 O documento final é entregue em PDF pelo Canvas.
 
-- **Testes funcionais:** 117 casos executados (rodada oficial de 07/12/2026 e sessões exploratórias de 09/12/2026). 72 passaram e 45 falharam, com 38 defeitos registrados: 4 críticos, 9 altos, 16 médios e 9 baixos. A conclusão da equipe é não liberar esta versão para uso com pacientes.
+- **Testes funcionais:** 119 casos executados (rodada oficial de 07/12/2026 e sessões exploratórias de 09/12/2026). 72 passaram e 47 falharam, com 40 defeitos registrados: 4 críticos, 10 altos, 16 médios e 10 baixos. A conclusão da equipe é não liberar esta versão para uso com pacientes.
 - **Desempenho (JMeter):** com 50 usuários, o RNF03 foi atendido (p95 de 4 ms). No stress, a capacidade foi de 1.600 usuários, a ruptura veio com 2.000, e a API se recuperou sozinha. O gargalo é o login. Detalhes em [`jmeter/README.md`](jmeter/README.md).
 
 ## Estrutura
@@ -40,7 +40,7 @@ tests/
 docs/
   diagramas/        arquitetura, casos de uso, estados e dados
   evidencias/       sessões exploratórias, lembretes, telas e execução do CI
-  defeitos/         relatórios DEF-01 a DEF-38
+  defeitos/         relatórios DEF-01 a DEF-40
 jmeter/             planos .jmx, resultados .jtl e relatórios HTML de carga e stress (RNF03)
 .github/workflows/  pipeline que sobe o sistema e executa a suíte a cada push
 ```
@@ -80,4 +80,4 @@ Os testes de carga e de stress com o JMeter estão explicados em [`jmeter/README
 - Cada teste automatizado prepara os próprios dados e não depende da ordem de execução.
 - As datas são calculadas nos testes (ex.: "próximo dia de atendimento"), nunca fixas.
 - Só usamos dados fictícios.
-- Cada defeito tem um relatório em `docs/defeitos/` no modelo 7.2 e uma issue no repositório (#1 a #38, a issue #N é o DEF-N), com severidade e prioridade.
+- Cada defeito tem um relatório em `docs/defeitos/`, com os campos definidos na gestão de defeitos do plano, e uma issue no repositório (#1 a #40, a issue #N é o DEF-N), com severidade e prioridade.

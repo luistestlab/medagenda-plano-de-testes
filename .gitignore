@@ -3,3 +3,6 @@ playwright-report/
 test-results/
 tests/relatorios/
 *.log
+
+# cache local de login das sessões exploratórias
+*.tokens.json

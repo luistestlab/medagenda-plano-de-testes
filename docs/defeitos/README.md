@@ -1,6 +1,6 @@
 # Relatórios de defeito
 
-Defeitos encontrados na rodada oficial de 07/12/2026 (modelo 7.2). Cada um também é uma issue do repositório: a issue #N é o DEF-N. Todos estão abertos, porque o código do MedAgenda não foi alterado.
+Defeitos encontrados na rodada oficial de 07/12/2026 (DEF-01 a DEF-33) e nas sessões exploratórias de 09/12/2026 (DEF-34 a DEF-38). Cada um também é uma issue do repositório: a issue #N é o DEF-N. Todos estão abertos, porque o código do MedAgenda não foi alterado.
 
 | ID | Título | Requisito | Severidade | Prioridade | Caso |
 |---|---|---|---|---|---|
@@ -37,3 +37,9 @@ Defeitos encontrados na rodada oficial de 07/12/2026 (modelo 7.2). Cada um tamb�
 | [DEF-31](DEF-31.md) | Busca de paciente pelo CPF completo não encontra a ficha | RF03 | Média | Média | CT-091 |
 | [DEF-32](DEF-32.md) | "Quero cancelar minha consulta" recebe a resposta de próxima consulta | RF13, RN18 | Baixa | Baixa | CT-100 |
 | [DEF-33](DEF-33.md) | Relatório aceita data inexistente (mês 13) | RNF01 | Baixa | Baixa | CT-099 |
+| [DEF-34](DEF-34.md) | Assistente não orienta ligar 192 quando o sinal de urgência tem espaço extra, acento a mais ou outra forma da palavra | RN18 | Alta | Alta | CT-105, CT-106 |
+| [DEF-35](DEF-35.md) | Lembrete é enviado para consulta já realizada | RN15, RF12 | Média | Média | CT-110 |
+| [DEF-36](DEF-36.md) | Assistente responde "Não entendi" à sugestão "Como cancelo uma consulta?" oferecida pela própria tela | RF13 | Baixa | Média | CT-108 |
+| [DEF-37](DEF-37.md) | Mensagem longa sem espaços estoura a área da conversa do assistente | RNF05, RNF07 | Baixa | Baixa | CT-109 |
+| [DEF-38](DEF-38.md) | Atestado em PDF termina a data com "vírgula e ponto" | RN14, RN19 | Baixa | Baixa | CT-113 |
+| [DEF-39](DEF-39.md) | Lista de consultas (Agenda e Minhas consultas) mostra o horário em UTC, 3 horas a mais | RN19 | Alta | Alta | CT-118 |
